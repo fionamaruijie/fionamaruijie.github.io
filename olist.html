@@ -1,25 +1,12 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Olist Marketplace Analytics · Ruijie Ma</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f9f5ed;color:#273e60;font:15px/1.45 system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:16px clamp(12px,3vw,30px)}header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between}a{color:inherit;text-underline-offset:4px}header a{font-size:14px}h1{font:normal clamp(24px,4vw,36px) Georgia,serif;margin:14px 0}nav{position:sticky;top:0;background:#f9f5ed;padding:8px 0;z-index:1}nav a{padding:7px 14px;border:1px solid #ccd5de;border-radius:30px;background:white;text-decoration:none;font-weight:550;font-size:14px}nav a:hover{background:#f8dce6}nav a[aria-current]{color:white;background:#273e60}section{overflow:auto;background:white;border:1px solid #dae0e7;border-radius:14px;margin-top:6px}iframe{display:block;width:100%;min-width:1060px;border:0}p{margin:10px 0;font-size:13px}#hint{display:none}@media(max-width:1120px){#hint{display:block}nav a{font-size:13px;padding:6px 10px}}
+*{box-sizing:border-box}body{margin:0;background:#f9f5ed;color:#273e60;font:15px/1.45 system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:16px clamp(12px,3vw,30px)}header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between}a{color:inherit;text-underline-offset:4px}header a{font-size:14px}h1{font:normal clamp(24px,4vw,36px) Georgia,serif;margin:14px 0}nav{position:sticky;top:0;background:#f9f5ed;padding:8px 0;z-index:1}nav a{padding:7px 14px;border:1px solid #ccd5de;border-radius:30px;background:white;text-decoration:none;font-weight:550;font-size:14px}nav a:hover{background:#f8dce6}nav a[aria-current]{color:white;background:#273e60}section{overflow:auto;background:white;border:1px solid #dae0e7;border-radius:14px;margin-top:6px}iframe{display:block;width:100%;min-width:1069px;border:0}p{margin:10px 0;font-size:13px}#hint{display:none}@media(max-width:1120px){#hint{display:block}nav a{font-size:13px;padding:6px 10px}}
 </style>
-<main><header><a href="./">← Fiona’s portfolio</a><a href="https://github.com/fionamaruijie/olist-data-quality-decision-system/blob/main/reports/Executive-Brief.md">Executive brief ↗</a></header>
+<main><header><a href="./#desk">← Fiona’s portfolio</a><a href="https://github.com/fionamaruijie/olist-data-quality-decision-system/blob/main/reports/Executive-Brief.md">Executive brief ↗</a></header>
 <h1>Olist Marketplace Analytics</h1>
-<nav aria-label="Tableau views"><a href="#Story">Story</a><a href="#Overview">Overview</a><a href="#Detail">Detail</a><a href="#Fulfillment">Fulfillment</a><a href="#Reviewtiming">Review timing</a><a href="#Repeatpurchases">Repeat purchases</a></nav>
-<p id="hint">Scroll sideways within the chart to see the full dashboard.</p>
-<section tabindex="0" aria-label="Interactive Tableau workbook"><iframe title="Olist Tableau Story" height="670" allowfullscreen></iframe></section>
-<header><p>Ruijie Ma · Olist Brazilian E-Commerce Public Dataset, 2016–2018</p><a id="open" target="_blank" rel="noopener">Open in Tableau ↗</a></header></main>
-<script>
-const tabs=[...document.querySelectorAll('nav a')],frame=document.querySelector('iframe');
-function displayView(){
- const current=tabs.find(t=>t.hash===location.hash)||tabs[0];
- tabs.forEach(t=>t===current?t.setAttribute('aria-current','page'):t.removeAttribute('aria-current'));
- const url='https://public.tableau.com/views/OlistMarketplaceAnalytics_17983373531060/'+current.hash.slice(1);
- frame.title='Olist | '+current.textContent;
- frame.height=[670,2650,3115,1595,530,530][tabs.indexOf(current)];
- frame.src=url+'?:showVizHome=no&:embed=yes&:tabs=no&:toolbar=yes&:language=en-US';
- document.querySelector('#open').href=url+'?:showVizHome=no&:embed=yes&:tabs=yes&:toolbar=yes';
- frame.parentElement.scrollLeft=0;window.scrollTo(0,0);
-}
-window.addEventListener('hashchange',displayView);displayView();
-</script></html>
+<nav aria-label="Project links"><a href="https://public.tableau.com/app/profile/ruijie.ma6873/viz/OlistMarketplaceAnalytics_17983373531060/Story" aria-current="page" target="_blank" rel="noopener">Open Tableau Story ↗</a><a href="https://github.com/fionamaruijie/olist-data-quality-decision-system">GitHub ↗</a></nav>
+<p>Delivered GMV grew 181.6% between the first halves of 2017 and 2018. How much of that growth came from returning buyers?</p>
+<p id="hint">For a wider view, open the Story in Tableau Public.</p>
+<section tabindex="0" aria-label="Interactive Tableau workbook"><iframe title="Olist Marketplace Analytics · Four interactive dashboards" height="2767" src="https://public.tableau.com/views/OlistMarketplaceAnalytics_17983373531060/Story?:showVizHome=no&amp;:embed=yes&amp;:tabs=no&amp;:toolbar=yes&amp;:language=en-US" allowfullscreen></iframe></section>
+<header><p>Ruijie Ma · Olist Brazilian E-Commerce Public Dataset, 2016–2018</p><a href="#top">Back to top ↑</a></header></main></html>
